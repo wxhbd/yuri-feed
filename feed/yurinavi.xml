@@ -12,7 +12,7 @@
 	<atom:link href="https://yurinavi.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://yurinavi.com</link>
 	<description>百合漫画・アニメに関する情報をお届け</description>
-	<lastBuildDate>Fri, 27 Nov 2026 08:17:23 +0000</lastBuildDate>
+	<lastBuildDate>Fri, 27 Nov 2026 11:04:32 +0000</lastBuildDate>
 	<language>ja</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,20 @@
 	<height>32</height>
 </image> 
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com"/><atom:link rel="hub" href="https://pubsubhubbub.superfeedr.com"/>	<item>
+		<title>「好都合セミフレンド」1~3巻などきらら作品が約50%OFFになるセール開催</title>
+		<link>https://yurinavi.com/2026/11/28/kirara-rel-4/</link>
+		
+		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
+		<pubDate>Sat, 28 Nov 2026 11:00:29 +0000</pubDate>
+				<category><![CDATA[セール情報]]></category>
+		<guid isPermaLink="false">https://yurinavi.com/?p=116313</guid>
+
+					<description><![CDATA[きららセール開催！]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>【11/27更新】「さきゅりふぁいす！」1~2巻などキルタイムの百合漫画が40~85%OFFセールに</title>
 		<link>https://yurinavi.com/2026/11/27/kirutaimu-rel/</link>
 		
@@ -211,20 +225,6 @@
 		<guid isPermaLink="false">https://yurinavi.com/?p=116093</guid>
 
 					<description><![CDATA[話題になった百合ニュースをピックアップ！]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>KADOKAWAの百合漫画35タイトルが85%OFFで一冊99円になる超セール開催！</title>
-		<link>https://yurinavi.com/2026/11/16/kadokawa-24/</link>
-		
-		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
-		<pubDate>Mon, 16 Nov 2026 11:09:27 +0000</pubDate>
-				<category><![CDATA[セール情報]]></category>
-		<guid isPermaLink="false">http://yurinavi.com/?p=68491</guid>
-
-					<description><![CDATA[KADOKAWAの大規模セールがスタート！]]></description>
 		
 		
 		
