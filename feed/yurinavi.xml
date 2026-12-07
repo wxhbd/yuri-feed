@@ -12,7 +12,7 @@
 	<atom:link href="https://yurinavi.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://yurinavi.com</link>
 	<description>百合漫画・アニメに関する情報をお届け</description>
-	<lastBuildDate>Fri, 04 Dec 2026 11:59:56 +0000</lastBuildDate>
+	<lastBuildDate>Sun, 06 Dec 2026 10:32:25 +0000</lastBuildDate>
 	<language>ja</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,20 @@
 	<height>32</height>
 </image> 
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com"/><atom:link rel="hub" href="https://pubsubhubbub.superfeedr.com"/>	<item>
+		<title>【12/7まで】集英社ブラックフライデーセール開催中！漫画版「わたなれ」「明日ちゃんのセーラー服」など百合漫画が50%OFFで半額に</title>
+		<link>https://yurinavi.com/2026/12/06/marimite-sale-2/</link>
+		
+		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
+		<pubDate>Sun, 06 Dec 2026 10:33:56 +0000</pubDate>
+				<category><![CDATA[セール情報]]></category>
+		<guid isPermaLink="false">http://yurinavi.com/?p=52894</guid>
+
+					<description><![CDATA[集英社の百合漫画がセールに！]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>「ささめきこと」全9巻などKADOKAWAの百合漫画が85%OFFで一冊99円になる超セール開催！【12/4更新】</title>
 		<link>https://yurinavi.com/2026/12/04/kadokawa-rel-15/</link>
 		
@@ -208,21 +222,6 @@
 		<guid isPermaLink="false">http://yurinavi.com/?p=17810</guid>
 
 					<description><![CDATA[竹書房のセールが開催！]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>【まとめ】「安達としまむら」9巻など2026年10月に発売された百合漫画</title>
-		<link>https://yurinavi.com/2026/11/25/yuricale-202610/</link>
-		
-		<dc:creator><![CDATA[書籍情報]]></dc:creator>
-		<pubDate>Wed, 25 Nov 2026 11:07:30 +0000</pubDate>
-				<category><![CDATA[まとめ]]></category>
-		<category><![CDATA[百合漫画]]></category>
-		<guid isPermaLink="false">https://yurinavi.com/?p=116257</guid>
-
-					<description><![CDATA[2026年10月に発売された百合漫画の情報になります。]]></description>
 		
 		
 		
