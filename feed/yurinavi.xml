@@ -12,7 +12,7 @@
 	<atom:link href="https://yurinavi.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://yurinavi.com</link>
 	<description>百合漫画・アニメに関する情報をお届け</description>
-	<lastBuildDate>Mon, 07 Dec 2026 08:04:22 +0000</lastBuildDate>
+	<lastBuildDate>Tue, 08 Dec 2026 11:39:49 +0000</lastBuildDate>
 	<language>ja</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,23 @@
 	<height>32</height>
 </image> 
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com"/><atom:link rel="hub" href="https://pubsubhubbub.superfeedr.com"/>	<item>
+		<title>TVアニメ「ムルシエラゴ」メインPV＆キービジュアル公開。2027年1月9日より放送開始</title>
+		<link>https://yurinavi.com/2026/12/08/murushi-anime-pv/</link>
+		
+		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
+		<pubDate>Tue, 08 Dec 2026 11:39:41 +0000</pubDate>
+				<category><![CDATA[百合アニメ]]></category>
+		<category><![CDATA[MURCIÉLAGO-ムルシエラゴ-]]></category>
+		<category><![CDATA[よしむらかな]]></category>
+		<category><![CDATA[ムルシエラゴ]]></category>
+		<guid isPermaLink="false">https://yurinavi.com/?p=116613</guid>
+
+					<description><![CDATA[よしむらかな先生原作のTVアニメ「MURCIÉLAGO-ムルシエラゴ-」のメインPV及びキービジュアルが公開されました。]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>TVアニメ「気になってる人が男じゃなかった」本PV公開。ED主題歌は音羽-otoha-が担当</title>
 		<link>https://yurinavi.com/2026/12/07/kinioto-anime-pv/</link>
 		
@@ -210,20 +227,6 @@
 		<guid isPermaLink="false">https://yurinavi.com/?p=116313</guid>
 
 					<description><![CDATA[きららセール開催！]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>【11/27更新】「さきゅりふぁいす！」1~2巻などキルタイムの百合漫画が40~85%OFFセールに</title>
-		<link>https://yurinavi.com/2026/11/27/kirutaimu-rel/</link>
-		
-		<dc:creator><![CDATA[書籍情報]]></dc:creator>
-		<pubDate>Fri, 27 Nov 2026 09:00:43 +0000</pubDate>
-				<category><![CDATA[セール情報]]></category>
-		<guid isPermaLink="false">https://yurinavi.com/?p=116306</guid>
-
-					<description><![CDATA[キルタイムの百合漫画がセールに！！]]></description>
 		
 		
 		
