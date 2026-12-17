@@ -12,7 +12,7 @@
 	<atom:link href="https://yurinavi.com/feed/" rel="self" type="application/rss+xml" />
 	<link>https://yurinavi.com</link>
 	<description>百合漫画・アニメに関する情報をお届け</description>
-	<lastBuildDate>Tue, 15 Dec 2026 15:58:48 +0000</lastBuildDate>
+	<lastBuildDate>Wed, 16 Dec 2026 08:12:30 +0000</lastBuildDate>
 	<language>ja</language>
 	<sy:updatePeriod>
 	hourly	</sy:updatePeriod>
@@ -28,6 +28,21 @@
 	<height>32</height>
 </image> 
 <atom:link rel="hub" href="https://pubsubhubbub.appspot.com"/><atom:link rel="hub" href="https://pubsubhubbub.superfeedr.com"/>	<item>
+		<title>高校生と小学生のピュア百合読み切り漫画「りのちゃんの好きなこと」など注目百合ニュース【11月16日～29日まとめ】</title>
+		<link>https://yurinavi.com/2026/12/16/yurinews-matome405/</link>
+		
+		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
+		<pubDate>Wed, 16 Dec 2026 11:00:32 +0000</pubDate>
+				<category><![CDATA[まとめ]]></category>
+		<category><![CDATA[まとめ:注目ニュース]]></category>
+		<guid isPermaLink="false">https://yurinavi.com/?p=116852</guid>
+
+					<description><![CDATA[話題になった百合ニュースをピックアップ！]]></description>
+		
+		
+		
+			</item>
+		<item>
 		<title>【12/16限定】「ゆるキャン△」1~19巻などが50%ポイント還元になる1DAYセール開催！(DAY 3)</title>
 		<link>https://yurinavi.com/2026/12/16/1daysale-3/</link>
 		
@@ -210,20 +225,6 @@
 		<guid isPermaLink="false">https://yurinavi.com/?p=116590</guid>
 
 					<description><![CDATA[百合姫のビッグセール最終日！]]></description>
-		
-		
-		
-			</item>
-		<item>
-		<title>【12/7まで】集英社ブラックフライデーセール開催中！漫画版「わたなれ」「明日ちゃんのセーラー服」など百合漫画が50%OFFで半額に</title>
-		<link>https://yurinavi.com/2026/12/06/marimite-sale-2/</link>
-		
-		<dc:creator><![CDATA[ふりっぺ]]></dc:creator>
-		<pubDate>Sun, 06 Dec 2026 10:33:56 +0000</pubDate>
-				<category><![CDATA[セール情報]]></category>
-		<guid isPermaLink="false">http://yurinavi.com/?p=52894</guid>
-
-					<description><![CDATA[集英社の百合漫画がセールに！]]></description>
 		
 		
 		
